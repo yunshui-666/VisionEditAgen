@@ -1,0 +1,11 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+data/
+*.sqlite*
+node_modules/
+dist/
+.idea/
+benchmark/results/

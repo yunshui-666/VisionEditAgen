@@ -1,0 +1,35 @@
+{
+  "cases": [
+    {
+      "id": "mock-living-room",
+      "image": "builtin:living-room",
+      "instruction": "将沙发改成深蓝色，删除桌上的杯子，在窗边添加一盆绿植，保持其他区域不变。",
+      "expected_tasks": [
+        {
+          "task_id": "expected-sofa",
+          "operation": "recolor",
+          "target": "沙发",
+          "instruction": "将沙发改成深蓝色",
+          "acceptance_criteria": ["沙发主体为深蓝，轮廓保持"]
+        },
+        {
+          "task_id": "expected-cup",
+          "operation": "remove",
+          "target": "杯子",
+          "instruction": "删除桌上的杯子",
+          "acceptance_criteria": ["桌面的杯子完全消失"]
+        },
+        {
+          "task_id": "expected-plant",
+          "operation": "add",
+          "target": "绿植",
+          "placement": "窗下右侧空白区域",
+          "instruction": "在窗边添加一盆绿植",
+          "acceptance_criteria": ["窗边出现盆栽，背景维持原样"]
+        }
+      ],
+      "editable_bboxes": [[105, 305, 564, 514], [550, 417, 607, 466], [771, 337, 886, 487]],
+      "human_review": {"reviewer": null, "complete_success": null, "subtasks": null, "notes": null}
+    }
+  ]
+}
